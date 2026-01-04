@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  background-image: url("./Background2.png");
+  background-size: cover; /* IMPORTANT */
+  background-position: center; /* IMPORTANT */
+  background-repeat: no-repeat; /* IMPORTANT */
+}
+.headers {
+  color: white;
+  display: flex;
+  flex-flow: row;
+  /* justify-content: space-around; */
+  align-items: center;
+  margin-left: 50px;
+  font-size: 40px;
+  font-style: italic;
+}
+.links {
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+  font-size: 60px;
+  margin-left: 300px;
+  gap: 30px;
+}
+
+.main_text {
+  display: flex;
+  flex-flow: row;
+  justify-content: space-evenly;
+  color: white;
+
+  margin-top: 100px;
+  align-items: center;
+}
+#dont_wait {
+  font-style: italic;
+  font-size: 200px;
+}
+#order_now {
+  color: orange;
+  font-style: italic;
+}
+#img {
+  height: 1000px;
+  width: 1000px;
+}
+h1 {
+  font-size: 100px;
+  font-style: italic;
+}
+#checkBtn {
+  height: 100px;
+  width: 500px;
+  border-radius: 30px;
+  cursor: pointer;
+  background-color: rgb(209, 199, 199);
+  font-size: 40px;
+}
+
+#items {
+  height: 300px;
+  width: 300px;
+  margin-left: 100px;
+  display: flex;
+  flex-flow: row;
+  border: 2px solid white;
+  border-radius: 100%;
+  background: transparent;
+}
+
+#food {
+  border: 2px solid white;
+  border-radius: 100%;
+}
+button {
+  background: transparent;
+}
