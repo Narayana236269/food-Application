@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CollegeResto | Taste The Happiness</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header class="navbar">
+      <a href="#home" class="logo"> College<span>Resto.</span> </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#menu" class="nav-btn">Explore Food ↗</a>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="tagline">✦ FRESH FOOD. HAPPY MOOD.</p>
+
+          <h1>
+            Good Food.<br />
+            <span>Good Mood.</span>
+          </h1>
+
+          <p class="description">
+            Hungry between classes? We've got you! Enjoy delicious food, freshly
+            prepared to make every college break special.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#menu" class="primary-btn"> Explore Menu → </a>
+
+            <span class="delivery-text">
+              <span class="dot"></span>
+              Freshly prepared for you
+            </span>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <h3>20+</h3>
+              <p>Food Items</p>
+            </div>
+
+            <div>
+              <h3>100%</h3>
+              <p>Fresh Taste</p>
+            </div>
+
+            <div>
+              <h3>Fast</h3>
+              <p>Service</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Food Display -->
+        <div class="hero-image-section">
+          <div class="image-circle">
+            <img src="./food1.png" alt="Delicious burger" id="main_food_img" />
+          </div>
+
+          <div class="floating-card">
+            <span>✦</span>
+            <div>
+              <h4 id="food_name">Classic Burger</h4>
+              <p id="food_price">₹129</p>
+            </div>
+          </div>
+
+          <div class="round-text">TASTY • FRESH • DELICIOUS •</div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section class="menu-section" id="menu">
+        <div class="menu-heading">
+          <p class="tagline">✦ PICK YOUR FAVORITE</p>
+
+          <h2>What's Your <span>Craving?</span></h2>
+
+          <p>Choose your favorite food and enjoy every bite.</p>
+        </div>
+
+        <div id="items" class="food-items"></div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about-section" id="about">
+        <p class="tagline">✦ OUR STORY</p>
+
+        <h2>
+          Made With Love.<br />
+          Served With Happiness.
+        </h2>
+
+        <p>
+          CollegeResto brings tasty, fresh and affordable food closer to every
+          student.
+        </p>
+      </section>
+
+      <!-- Footer -->
+      <footer id="contact">
+        <h2>College<span>Resto.</span></h2>
+
+        <p>Good food makes college life better.</p>
+
+        <p class="copyright">© 2026 CollegeResto. All Rights Reserved.</p>
+      </footer>
+    </main>
+
+    <script src="logic.js"></script>
+  </body>
+</html>
